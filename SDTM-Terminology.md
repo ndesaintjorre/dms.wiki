@@ -1,6 +1,6 @@
 | Code | Codelist Code | Extensible | Name | SubmissionValue | Xml |
-|---|---|---|---|---|
-| [C71148](https://github.com/ndesaintjorre/dms/blob/master/cdisc_standard/terminology/SDTM_Terminology.odm.xml) |   | Yes  | Position  | [POSITION](#) |  |
+|---|---|---|---|---|---|
+| [C71148](https://github.com/ndesaintjorre/dms/blob/master/cdisc_standard/terminology/SDTM_Terminology.odm.xml) |   | Yes  | Position  | [POSITION](#) | [xml](#) |
 | C77532 | C71148 |   | Position | DECUBITUS  | xml |
 | C62173 | C71148 |   | Position | FOWLERS | xml |
 

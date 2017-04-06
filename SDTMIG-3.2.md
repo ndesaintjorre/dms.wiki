@@ -6,5 +6,5 @@ This document comprises the CDISC Version 3.2 (V3.2) Study Data Tabulation Model
 
 ### 1.2 Organization of this Document
 This document is organized into the following sections:
-* Section 1 - Introduction, provides an overall introduction to the V3.2 models and describes changes from prior versions.
+* [Section 1](https://github.com/ndesaintjorre/dms/commit/90a249100ee8b6755e3c582c375d62f1f48e5525#diff-db65b9ef3e71dc158ab7929d7a4442a2) - Introduction, provides an overall introduction to the V3.2 models and describes changes from prior versions.
 

@@ -1,0 +1,11 @@
+```
+<CodeList OID="CL.C71148.POSITION" Name="Position" DataType="text" nciodm:ExtCodeID="C71148" nciodm:CodeListExtensible="Yes">
+<Description>
+    <TranslatedText xml:lang="en">Terminology codelist used with Body Position within CDISC.</TranslatedText>
+</Description>
+...
+<nciodm:CDISCSubmissionValue>POSITION</nciodm:CDISCSubmissionValue>
+<nciodm:CDISCSynonym>Position</nciodm:CDISCSynonym>
+<nciodm:PreferredTerm>CDISC SDTM Body Position Terminology</nciodm:PreferredTerm>
+</CodeList>
+```

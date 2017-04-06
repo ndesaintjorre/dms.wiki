@@ -1,8 +1,8 @@
-| Code | Codelist Code | Extensible | Name | SubmissionValue |
+| Code | Codelist Code | Extensible | Name | SubmissionValue | Xml |
 |---|---|---|---|---|
-| [C71148](https://github.com/ndesaintjorre/dms/blob/master/cdisc_standard/terminology/SDTM_Terminology.odm.xml) |   | Yes  | Position  | [POSITION](#) |
-| C77532 | C71148 |   | Position | DECUBITUS  |
-| C62173 | C71148 |   | Position | FOWLERS |
+| [C71148](https://github.com/ndesaintjorre/dms/blob/master/cdisc_standard/terminology/SDTM_Terminology.odm.xml) |   | Yes  | Position  | [POSITION](#) |  |
+| C77532 | C71148 |   | Position | DECUBITUS  | xml |
+| C62173 | C71148 |   | Position | FOWLERS | xml |
 
 ```
 <CodeList OID="CL.C71148.POSITION" Name="Position" DataType="text" nciodm:ExtCodeID="C71148" nciodm:CodeListExtensible="Yes">

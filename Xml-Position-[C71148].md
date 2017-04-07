@@ -1,4 +1,4 @@
-[Back to the Specification POSITION page](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position)
+[Back to the POSITION Specification page](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position)
 
 Xml Code:  
 ```

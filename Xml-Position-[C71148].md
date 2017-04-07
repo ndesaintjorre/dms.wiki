@@ -1,4 +1,6 @@
-Xml Code: (Back to the Specification POSITION page) [Back](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position)
+[Back to the Specification POSITION page](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position)
+
+Xml Code:  
 ```
 <CodeList OID="CL.C71148.POSITION" Name="Position" DataType="text" nciodm:ExtCodeID="C71148" nciodm:CodeListExtensible="Yes">
 <Description>

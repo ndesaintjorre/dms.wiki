@@ -5,5 +5,6 @@
 ### ODM
 ### DEFINE
 ### SDTM
-### SDTMIG
+### [SDTMIG](https://github.com/ndesaintjorre/dms/wiki/SDTMIG-3.2)
 ### ADAM
+### CONTROLLED TERMINOLOGY

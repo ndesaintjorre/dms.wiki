@@ -1,3 +1,4 @@
+Xml Code:
 ```
 <CodeList OID="CL.C71148.POSITION" Name="Position" DataType="text" nciodm:ExtCodeID="C71148" nciodm:CodeListExtensible="Yes">
 <Description>
@@ -9,3 +10,6 @@
 <nciodm:PreferredTerm>CDISC SDTM Body Position Terminology</nciodm:PreferredTerm>
 </CodeList>
 ```
+Available Codes:
+
+[Decubitus [C77532]](https://github.com/ndesaintjorre/dms/wiki/Xml-Position---Decubitus-%5BC77532%5D)

@@ -1,1 +1,9 @@
-Welcome to the dms wiki!
+# PROTOCOL
+# PRM
+# CDASH
+# LAB
+# ODM
+# DEFINE
+# SDTM
+# SDTMIG
+# ADAM

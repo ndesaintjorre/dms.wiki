@@ -5,6 +5,7 @@ VS – Description/Overview for Vital Signs Domain Model
 Measurements including but not limited to blood pressure, temperature, respiration, body surface area, BMI, height and weight.
 **VS – Specification for Vital Signs Domain Model**
 vs.xpt, Vital Signs — Findings, Version 3.2. One record per vital sign measurement per time point per visit per subject, Tabulation
+
 | **VariableName** | **VariableLabel** | **Type** | **CT, CodeList or Format** | **Role** | **CDISC Notes** | **Core** | xml |
 |---|---|---|---|---|---|---|---|
 | STUDYID | Study Identifier | Char |  | Identifier | Unique identifier for a study. | Req | [xml](https://github.com/ndesaintjorre/dms/wiki/Xml-Position-%5BC71148%5D) |

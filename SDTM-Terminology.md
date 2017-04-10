@@ -1,23 +1,23 @@
-**CL.C115388.SIXMW1TC** - 6 Minute Walk Functional Test Test Code
+**SIXMW1TC** - 6 Minute Walk Functional Test Test Code - [C115388]
 
-**CL.C115387.SIXMW1TN** - 6 Minute Walk Functional Test Test Name
+**SIXMW1TN** - 6 Minute Walk Functional Test Test Name - [C115387]
 
-**CL.C101805.AIMS01TC** - Abnormal Involuntary Movement Scale Questionnaire Test Code
+**AIMS01TC** - Abnormal Involuntary Movement Scale Questionnaire Test Code - [C101805]
 
-**CL.C101806.AIMS01TN** - Abnormal Involuntary Movement Scale Questionnaire Test Name
+**AIMS01TN** - Abnormal Involuntary Movement Scale Questionnaire Test Name - [C101806]
 
-**CL.C66767.ACN** - Action Taken with Study Treatment
+**ACN** - Action Taken with Study Treatment - [C66767]
 
-**CL.C101865.ACSPCAT** - Acute Coronary Syndrome Presentation Category
-
-...
-
-[**CL.C71148.POSITION**](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position) - Position
+**ACSPCAT** - Acute Coronary Syndrome Presentation Category - [C101865]
 
 ...
 
-**CL.C66741.VSTESTCD** - Vital Signs Test Code
+[**POSITION**](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position) - Position - [C71148]
 
-**CL.C67153.VSTEST** - Vital Signs Test Name
+...
+
+**VSTESTCD** - Vital Signs Test Code - [C66741]
+
+[**VSTEST**](#) - Vital Signs Test Name - [C67153]
 
 ...

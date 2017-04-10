@@ -12,4 +12,4 @@ CL.C101865.ACSPCAT - Acute Coronary Syndrome Presentation Category
 
 ...
 
-CL.C71148.POSITION - Position
+[CL.C71148.POSITION](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position) - Position

@@ -12,4 +12,4 @@ This document is organized into the following sections:
 
 
 [Vital Signs](https://github.com/ndesaintjorre/dms/wiki/Vital-Signs-(VS))
-
+[Adverse Events](https://github.com/ndesaintjorre/dms/wiki/Adverse-Events-(AE))

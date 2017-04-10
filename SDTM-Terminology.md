@@ -18,6 +18,6 @@
 
 **VSTESTCD** - Vital Signs Test Code - [C66741]
 
-[**VSTEST**](#) - Vital Signs Test Name - [C67153]
+[**VSTEST**](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---VSTEST) - Vital Signs Test Name - [C67153]
 
 ...

@@ -13,3 +13,11 @@
 ...
 
 [**CL.C71148.POSITION**](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position) - Position
+
+...
+
+**CL.C66741.VSTESTCD** - Vital Signs Test Code
+
+**CL.C67153.VSTEST** - Vital Signs Test Name
+
+...

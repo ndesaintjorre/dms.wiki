@@ -12,7 +12,7 @@
 
 ...
 
-[**POSITION**](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---Position) - Position - [C71148]
+[**POSITION**](https://github.com/ndesaintjorre/dms/wiki/SDTM-Terminology---POSITION-%5BC71148%5D) - Position - [C71148]
 
 ...
 
